@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cascade Route Lab</string>
+
+    <string name="brand_title">CASCADE ROUTE LAB</string>
+    <string name="brand_subtitle">KINETIC ROUTE ENGINEERING</string>
+    <string name="splash_status">CALIBRATING LAB</string>
+
+    <string name="menu_tagline">TURN THE ROTORS AND LAND THE ORB</string>
+    <string name="menu_last_route">LAST ROUTE %1$02d</string>
+    <string name="menu_no_route">NO ROUTE LOGGED YET</string>
+    <string name="tile_progress">PROGRESS</string>
+    <string name="tile_collection">COLLECTION</string>
+    <string name="tile_daily">DAILY MODE</string>
+    <string name="tile_cleared_of">%1$02d OF %2$02d</string>
+    <string name="tile_cores_of">%1$d OF %2$d</string>
+    <string name="label_streak">STREAK %1$d</string>
+
+    <string name="stat_routes_cleared">ROUTES CLEARED</string>
+    <string name="stat_best_efficiency">BEST EFFICIENCY</string>
+    <string name="stat_total_stars">TOTAL STARS</string>
+    <string name="stat_total_flux">TOTAL FLUX</string>
+    <string name="stat_daily_streak">DAILY STREAK</string>
+    <string name="stat_moves_left">MOVES LEFT</string>
+    <string name="stat_flux_gained">FLUX GAINED</string>
+    <string name="value_plain">%1$d</string>
+    <string name="value_padded">%1$02d</string>
+    <string name="value_percent">%1$d%%</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_hint">ROUTE %1$02d OF %2$02d</string>
+    <string name="settings">SETTINGS</string>
+    <string name="menu">MENU</string>
+
+    <string name="level_label">LEVEL %1$02d</string>
+    <string name="moves_label">MOVES %1$02d</string>
+    <string name="flux_label">FLUX %1$d</string>
+    <string name="target_label">TARGET P%1$d</string>
+    <string name="hint_rotate">TAP A ROTOR TO TURN IT. ONE MOVE EACH</string>
+    <string name="state_in_flight">ORB IN FLIGHT</string>
+    <string name="state_moves_spent">MOVES SPENT. RELEASING</string>
+    <string name="trace">TRACE</string>
+    <string name="drop">DROP</string>
+    <string name="trace_cost">%1$d</string>
+    <string name="ticker">SEED %1$d. ATTEMPT %2$d. TRACE COSTS %3$d FLUX</string>
+    <string name="fallback_banner">FALLBACK ROUTE ENGAGED</string>
+    <string name="pocket_label">P%1$d</string>
+
+    <string name="pause_title">LAB PAUSED</string>
+    <string name="resume">RESUME</string>
+
+    <string name="verdict_locked">ROUTE LOCKED</string>
+    <string name="verdict_off_target">OFF TARGET</string>
+    <string name="verdict_sealed">ROUTE SEALED</string>
+    <string name="verdict_landed">LANDED AT P%1$d</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="next_route">NEXT ROUTE</string>
+
+    <string name="progress_title">PROGRESS</string>
+    <string name="progress_empty">NO ROUTES LOGGED YET. CLEAR A ROUTE TO FILL THE LOG</string>
+    <string name="progress_log">ROUTE LOG</string>
+
+    <string name="collection_title">COLLECTION</string>
+    <string name="collection_empty">ONE CORE ONLINE. EARN FLUX TO UNLOCK MORE</string>
+    <string name="core_equip">EQUIP</string>
+    <string name="core_equipped">EQUIPPED</string>
+    <string name="core_lock">%1$d STARS AND %2$d FLUX</string>
+    <string name="core_ion">ION</string>
+    <string name="core_ember">EMBER</string>
+    <string name="core_prism">PRISM</string>
+    <string name="core_null">NULL</string>
+    <string name="core_halo">HALO</string>
+    <string name="core_quartz">QUARTZ</string>
+    <string name="core_volt">VOLT</string>
+    <string name="core_apex">APEX</string>
+
+    <string name="daily_title">DAILY MODE</string>
+    <string name="daily_seed">SEED %1$d</string>
+    <string name="daily_one_attempt">ONE ATTEMPT PER DAY</string>
+    <string name="daily_reward">DOUBLE FLUX</string>
+    <string name="daily_start">START DAILY</string>
+    <string name="daily_completed">COMPLETED TODAY</string>
+    <string name="daily_error">DAILY LOG UNREADABLE. TAP TO REBUILD</string>
+    <string name="daily_day">DAY %1$d</string>
+    <string name="daily_streak_caption">SEVEN DAY LOG</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="setting_trace_assist">TRACE ASSIST</string>
+    <string name="setting_trace_assist_value">ONE FREE TRACE PER ROUTE</string>
+    <string name="setting_cascade_speed">CASCADE SPEED</string>
+    <string name="setting_contrast">HIGH CONTRAST ROUTE</string>
+    <string name="setting_reset">RESET PROGRESS</string>
+    <string name="setting_on">ON</string>
+    <string name="setting_off">OFF</string>
+    <string name="speed_normal">NORMAL</string>
+    <string name="speed_fast">FAST</string>
+    <string name="reset_title">RESET EVERYTHING</string>
+    <string name="reset_body">LEVELS, STARS, FLUX AND CORES ARE CLEARED. SETTINGS ARE KEPT.</string>
+    <string name="reset_confirm">RESET</string>
+    <string name="reset_cancel">CANCEL</string>
+
+    <string name="route_title_1">FIRST DESCENT</string>
+    <string name="route_title_2">RAIL BOUNCE</string>
+    <string name="route_title_3">SPLIT SPOUT</string>
+    <string name="route_title_4">BOLT GARDEN</string>
+    <string name="route_title_5">CHARGE CHAIN</string>
+    <string name="route_title_6">NARROW GATE</string>
+    <string name="route_title_7">DOUBLE BACK</string>
+    <string name="route_title_8">DEEP FUNNEL</string>
+
+    <string name="cd_logo">Cascade Route Lab emblem</string>
+    <string name="cd_orb">Cascade orb</string>
+    <string name="cd_pocket">Collector pocket %1$d</string>
+    <string name="cd_target_pocket">Target collector pocket %1$d</string>
+    <string name="cd_rotor">Segment at row %1$d column %2$d</string>
+    <string name="cd_pause">Pause the lab</string>
+    <string name="cd_flux">Flux cell</string>
+    <string name="cd_core">Rotor core art</string>
+    <string name="cd_nozzle">Launch nozzle</string>
+
+    <string name="sd_blade_left">blade turning left</string>
+    <string name="sd_blade_right">blade turning right</string>
+    <string name="sd_spout_down">spout down</string>
+    <string name="sd_spout_left">spout left</string>
+    <string name="sd_spout_right">spout right</string>
+    <string name="sd_spout_up">spout up and sealed</string>
+    <string name="sd_wall">solid wall</string>
+    <string name="sd_bolted">bolted and fixed</string>
+    <string name="sd_equipped">equipped</string>
+    <string name="sd_locked">locked</string>
+    <string name="sd_available">available</string>
+</resources>
